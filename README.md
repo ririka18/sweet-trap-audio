@@ -5,3 +5,4 @@ Audio used by the RIRIKA'S SWEET TRAP website, served through jsDelivr. These fi
 
 - `shrine/`：神域巡禮 BGM／音效（來源 Pixabay，依 Pixabay Content License 使用）
 - `xmas/`：聖誕街 Jingle Bells 16-bit 版與音效（本站自製；旋律 Jingle Bells 為公有領域）；`bgm-leberch-christmas.mp3` 為聖誕街 BGM（來源 Pixabay，作者 Leberch，依 Pixabay Content License 使用）
+- `hanabi/`：跨年花火大會 BGM（來源 Pixabay，依 Pixabay Content License 使用）；`yakusoku-no-hanabi.mp3`「約束の花火」作者 _Yasuko_；`japan-new-year-piano.mp3`「Japan New Year Piano」作者 WELC0MEИ0
